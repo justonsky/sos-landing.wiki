@@ -1,7 +1,7 @@
 Welcome to the sos-landing documentation wiki!
 
 ## Documentation
-* 👿-Using our Hasura GraphQL backend
+* Using our Hasura GraphQL backend
 
 ## Tools We Use
 * [Hasura](https://hasura.io/)
